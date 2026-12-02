@@ -88,6 +88,8 @@ If you need to supply the key directly (e.g. in a CI/CD pipeline or Docker conta
 SYNQDB_AGENT_KEY=<your-agent-key>
 ```
 
+Generate the key under **Project settings → Agent key** in the dashboard. SynqDB stores only a hash of it, so the key is shown once: copy it when it appears. Generating a new key stops the old one from working.
+
 The key resolution order is:
 1. `SYNQDB_AGENT_KEY` environment variable
 2. Saved credential at `~/.synqdb-agent` (written by `synqdb-agent login`)
