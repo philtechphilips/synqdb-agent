@@ -1,11 +1,15 @@
 {
   "name": "synqdb-agent",
   "version": "1.2.0",
-  "description": "Local database relay agent for SynqDB \u2014 connects your local MySQL, PostgreSQL, SQL Server and SQLite databases to the SynqDB dashboard",
+  "description": "Local database relay agent for SynqDB — connects your local MySQL, PostgreSQL, SQL Server and SQLite databases to the SynqDB dashboard",
   "main": "index.js",
   "bin": {
     "synqdb-agent": "index.js"
   },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
   "scripts": {
     "start": "node index.js"
   },
